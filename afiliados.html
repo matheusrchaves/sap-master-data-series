@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Programa de afiliados — SAP Master Data Exam Kit | SAP Master Data Series</title>
-<meta name="description" content="Programa de afiliados do SAP Master Data Exam Kit: 50% de comissão por venda confirmada, posts prontos, e-mails, roteiro de story e imagens para divulgar.">
+<title>Programa de afiliados — Livros, Exam Preps e Exam Kit | SAP Master Data Series</title>
+<meta name="description" content="Programa de afiliados do catálogo SAP Master Data Series: indique livros impressos, Exam Preps online e Exam Kit. 50% nos digitais e percentual calculado nos impressos, com textos e imagens prontos.">
 <link rel="canonical" href="https://matheusrchaves.github.io/sap-master-data-series/afiliados.html">
 <meta name="theme-color" content="#0A1A3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SAP Master Data Series">
-<meta property="og:title" content="Programa de afiliados — SAP Master Data Exam Kit">
-<meta property="og:description" content="Indique o SAP Master Data Exam Kit e receba 50% por venda confirmada. Posts, e-mails, imagens e roteiros prontos para divulgar.">
+<meta property="og:title" content="Programa de afiliados — Livros, Exam Preps e Exam Kit">
+<meta property="og:description" content="Indique livros impressos, Exam Preps e Exam Kit. Comissão de 50% nos digitais e percentual calculado nos impressos. Textos, imagens e links por produto.">
 <meta property="og:url" content="https://matheusrchaves.github.io/sap-master-data-series/afiliados.html">
 <meta property="og:image" content="https://matheusrchaves.github.io/sap-master-data-series/catalogo/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Programa de afiliados — SAP Master Data Exam Kit">
-<meta name="twitter:description" content="50% de comissão por venda confirmada. Posts, e-mails, imagens e roteiros prontos para divulgar.">
+<meta name="twitter:title" content="Programa de afiliados — Livros, Exam Preps e Exam Kit">
+<meta name="twitter:description" content="Comissão de 50% nos digitais e percentual calculado nos impressos. Textos, imagens e links por produto.">
 <meta name="twitter:image" content="https://matheusrchaves.github.io/sap-master-data-series/catalogo/og-image.jpg">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
@@ -284,6 +284,58 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
   html{scroll-behavior:auto}
   .btn{transition:none}
 }
+
+/* catálogo, produtos e comissões (v2) */
+.prog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.linecard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 26px 22px;display:flex;flex-direction:column}
+.linecard.full{grid-column:1/-1}
+.linehead{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:12px;flex-wrap:wrap}
+.linehead > div{flex:1 1 420px}
+.linehead h3{font-size:21px;letter-spacing:-.02em;color:var(--navy);margin:0 0 5px}
+.linehead p{font-size:13.5px;color:var(--slate);line-height:1.55;margin:0;max-width:720px}
+.badge-soft{display:inline-flex;align-items:center;border-radius:999px;padding:6px 11px;background:#EAF2FC;color:var(--royal);font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;white-space:nowrap}
+.badge-soft.live{background:#EAF7F1;color:#0A6B4F}
+.badge-soft.soon{background:#FFF4E0;color:#8A5A00}
+.bookcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:4px}
+.coltitle{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--royal);margin:0 0 8px;padding-bottom:8px;border-bottom:1px solid var(--line-soft)}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line-soft)}
+.prow:last-child{border-bottom:0;padding-bottom:0}
+.prow .pname b{display:block;font-size:14px;color:var(--navy);letter-spacing:-.01em;line-height:1.3;font-weight:800}
+.prow .pname span{display:block;font-size:11.5px;color:var(--muted);font-weight:600;line-height:1.4;margin-top:2px}
+.prow .pmeta{text-align:right;white-space:nowrap}
+.prow .pmeta .pprice{display:block;font-size:11.5px;color:var(--muted);font-weight:600}
+.prow .pmeta .ppct{display:block;font-size:16px;font-weight:800;color:var(--royal);letter-spacing:-.01em;line-height:1.2}
+.prow .pmeta .ppct.muted{color:var(--muted);font-size:14px}
+.btn-mini{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;font-size:12px;font-weight:800;padding:9px 14px;white-space:nowrap;transition:background .15s,transform .15s}
+.btn-mini:hover{background:var(--royal);transform:translateY(-1px)}
+.btn-mini.muted{background:#EEF3FA;color:var(--muted);pointer-events:none}
+.btn-mini:focus-visible{outline:3px solid rgba(63,185,232,.75);outline-offset:2px}
+.line-note{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line-soft);font-size:12.5px;color:var(--muted);line-height:1.55}
+.line-note b{color:var(--navy)}
+.persona p b{color:var(--navy);font-weight:800}
+.calcbox{margin-top:16px;border:1px solid var(--line);background:#fff;border-radius:16px;padding:15px 18px;font-size:13px;color:var(--slate);line-height:1.6;max-width:480px}
+.calcbox b{color:var(--navy)}
+.msgrid{align-items:stretch}
+.kitbar{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin-top:18px}
+.kitbar b{display:block;font-size:16px;color:var(--navy);letter-spacing:-.01em}
+.kitbar span{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.5}
+.kitbar .btn{flex:0 0 auto;padding:12px 20px;font-size:13px;border-radius:999px;background:var(--navy);color:#fff;box-shadow:none}
+.kitbar .btn:hover{background:var(--royal)}
+@media (max-width:980px){
+  .prog-grid{grid-template-columns:1fr}
+  .linecard.full{grid-column:auto}
+}
+@media (max-width:720px){
+  .bookcols{grid-template-columns:1fr;gap:18px}
+  .prow{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}
+  .prow .btn-mini{grid-column:1/-1;justify-self:start;margin-top:2px}
+}
+@media (max-width:640px){
+  .linecard{padding:20px 18px 18px}
+  .libgrid{grid-template-columns:1fr}
+  .kitbar{padding:18px}
+  .kitbar .btn{width:100%}
+}
 </style>
 </head>
 <body>
@@ -304,28 +356,29 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
 <header class="hero">
   <div class="wrap heroin">
     <div>
-      <span class="eyebrow on-dark">Programa de afiliados · Exam Kit</span>
-      <h1>Indique o kit.<br>Fique com <em>50%</em>.</h1>
-      <p class="lead">Comissão de <b>50% por venda confirmada</b> do SAP Master Data Exam Kit. Você indica com o seu link, recebe pela Hotmart e usa posts, e-mails, imagens e roteiros prontos para divulgar.</p>
+      <span class="eyebrow on-dark">Programa de afiliados · Livros, Exam Preps e Exam Kit</span>
+      <h1>Indique o catálogo.<br>Receba por <em>cada venda</em>.</h1>
+      <p class="lead">Livros impressos, Exam Preps online e o Exam Kit: <b>nove produtos ativos</b> para divulgar com o seu link. Comissão de <b>50% nos digitais</b> e percentual calculado nos impressos para dividir o líquido 50/50 com o produtor.</p>
       <div class="hero-actions">
-        <a class="btn primary" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3715S108980084" target="_blank" rel="noopener">Solicitar afiliação na Hotmart <span aria-hidden="true">→</span></a>
-        <a class="btn ghoston" href="exam-kit.html">Ver a página do produto</a>
+        <a class="btn primary" href="#produtos">Ver produtos e comissões <span aria-hidden="true">↓</span></a>
+        <a class="btn ghoston" href="#ganhos">Entenda a comissão</a>
       </div>
       <div class="hero-meta">
-        <span>50% por venda confirmada</span>
+        <span>9 produtos ativos</span>
+        <span>Afiliação de 1 clique</span>
         <span>Pagamento pela Hotmart</span>
-        <span>Produto digital · R$ 197</span>
+        <span>Materiais prontos</span>
       </div>
     </div>
-    <aside class="hero-panel" aria-label="Resumo da comissão">
-      <div class="hp-label">Sua comissão</div>
+    <aside class="hero-panel" aria-label="Resumo das comissões">
+      <div class="hp-label">Comissão por produto</div>
       <div class="hp-num">50<span>%</span></div>
-      <div class="hp-cap">por venda confirmada</div>
+      <div class="hp-cap">nos digitais: Exam Kit e Exam Preps online</div>
       <div class="hp-line"></div>
-      <div class="hp-row"><span>Produto</span><b>Exam Kit · R$ 197</b></div>
-      <div class="hp-row"><span>Comissão</span><b>50% por venda</b></div>
-      <div class="hp-row"><span>Base de cálculo</span><b>Regras Hotmart</b></div>
-      <div class="hp-row"><span>Pagamento</span><b>Programa Hotmart</b></div>
+      <div class="hp-row"><span>Livros impressos</span><b>33,94% a 35,31%</b></div>
+      <div class="hp-row"><span>Exam Preps físicos</span><b>Em breve</b></div>
+      <div class="hp-row"><span>Atribuição</span><b>90 dias</b></div>
+      <div class="hp-row"><span>Pagamento</span><b>Hotmart</b></div>
     </aside>
   </div>
 </header>
@@ -335,44 +388,148 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
     <div class="sechead">
       <span class="eyebrow">Como funciona</span>
       <h2>Você indica. A Hotmart processa. A comissão é sua.</h2>
-      <p>Sem estoque, sem atendimento e sem criar produto. O trabalho é indicar com o seu link — o resto acontece na Hotmart.</p>
+      <p>Sem estoque, sem atendimento e sem criar produto. Escolha um ou mais produtos do catálogo, pegue o seu link e divulgue.</p>
     </div>
     <div class="steps">
       <div class="step">
         <span class="n">01</span>
-        <h3>Solicite a afiliação</h3>
-        <p>Peça entrada pelo <a href="https://affiliate.hotmart.com/affiliate-recruiting/view/3715S108980084" target="_blank" rel="noopener">link de recrutamento na Hotmart</a>. A aprovação e o acompanhamento ficam na própria plataforma.</p>
+        <h3>Escolha o produto</h3>
+        <p>Cada produto ativo tem a sua página de recrutamento na Hotmart. A afiliação é de <b>1 clique</b> para PF e PJ, com atribuição de 90 dias e comissão paga pela plataforma.</p>
       </div>
       <div class="step">
         <span class="n">02</span>
         <h3>Divulgue com o seu link</h3>
-        <p>Escolha o post, o e-mail ou o story, adapte ao seu tom e publique com o seu link de afiliado. As imagens desta página já estão prontas para baixar.</p>
+        <p>Use os posts, e-mails, roteiros e imagens desta página. Adapte ao seu tom, escolha o produto certo para o seu público e publique com o seu link de afiliado.</p>
       </div>
       <div class="step">
         <span class="n">03</span>
-        <h3>Receba 50% por venda</h3>
-        <p>A cada venda confirmada do Exam Kit, a comissão é de 50%, paga pela Hotmart conforme as regras do Programa de Afiliados.</p>
+        <h3>Receba a comissão</h3>
+        <p><b>50%</b> por venda confirmada nos digitais. Nos impressos, o percentual de cada título foi calculado para dividir o líquido 50/50 depois das taxas da Hotmart e do custo de impressão da UICLAP.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="dark-band" id="produto">
-  <div class="wrap inner product-grid">
-    <div>
-      <span class="eyebrow on-dark">O produto que você indica</span>
-      <h2>SAP Master Data Exam Kit</h2>
-      <p class="lead2">Um kit de prática para as certificações SAP <b>C_TS452 (MM)</b> e <b>C_TS413 (EAM)</b>: questões comentadas, simulados cronometrados, templates operacionais e um plano de 6 semanas. É digital, fica na área de membros da Hotmart e custa R$&nbsp;197.</p>
-      <p class="lead2" style="margin-top:14px">Material em português, independente, sem vínculo com a SAP. Garantia de 7 dias.</p>
-      <a class="linklight" href="exam-kit.html">Ver a página completa do Exam Kit <span aria-hidden="true">→</span></a>
+<section class="block soft" id="produtos">
+  <div class="wrap">
+    <div class="sechead">
+      <span class="eyebrow">Produtos e comissões</span>
+      <h2>Nove programas ativos. Cada um com o seu link.</h2>
+      <p>Todos com afiliação de 1 clique (PF e PJ), atribuição de 90 dias e comissão paga pela Hotmart. Escolha um produto ou indique o catálogo inteiro — os percentuais abaixo são os que estão configurados hoje.</p>
     </div>
-    <div class="statgrid" aria-label="Conteúdo do Exam Kit">
-      <div class="stat"><b>200</b><span>questões comentadas — 100 de MM e 100 de EAM</span></div>
-      <div class="stat"><b>2</b><span>simulados cronometrados com gabarito explicado</span></div>
-      <div class="stat"><b>12</b><span>templates XLSX para usar no projeto</span></div>
-      <div class="stat"><b>52</b><span>pontos no checklist de auditoria de dados</span></div>
-      <div class="stat"><b>127</b><span>termos no glossário EN→PT para a véspera</span></div>
-      <div class="stat"><b>6</b><span>semanas de plano de estudo, 45 min por dia</span></div>
+    <div class="prog-grid">
+      <article class="linecard full">
+        <div class="linehead">
+          <div>
+            <h3>Livros impressos</h3>
+            <p>Guias de referência SAP MM Master Data (C_TS452) e SAP EAM Master Data (C_TS413), impressos sob demanda pela UICLAP. O percentual de cada título foi calculado para dividir o líquido 50/50 depois das taxas da Hotmart e do custo de impressão.</p>
+          </div>
+          <span class="badge-soft live">6 ativos</span>
+        </div>
+        <div class="bookcols">
+          <div>
+            <div class="coltitle">SAP EAM Master Data · C_TS413</div>
+            <div class="prow">
+              <div class="pname"><b>SAP EAM Master Data · PT</b><span>Português · 302 p. · 16 × 23 cm</span></div>
+              <div class="pmeta"><span class="pprice">R$ 154,90</span><b class="ppct">35,23%</b></div>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/2665S109004607" target="_blank" rel="noopener">Solicitar</a>
+            </div>
+            <div class="prow">
+              <div class="pname"><b>SAP EAM Master Data · EN</b><span>Inglês · 296 p. · 16 × 23 cm</span></div>
+              <div class="pmeta"><span class="pprice">R$ 153,90</span><b class="ppct">35,31%</b></div>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3023S109005597" target="_blank" rel="noopener">Solicitar</a>
+            </div>
+            <div class="prow">
+              <div class="pname"><b>SAP EAM Master Data · ES</b><span>Espanhol · 301 p. · 16 × 23 cm</span></div>
+              <div class="pmeta"><span class="pprice">R$ 154,90</span><b class="ppct">35,26%</b></div>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3098S109005788" target="_blank" rel="noopener">Solicitar</a>
+            </div>
+          </div>
+          <div>
+            <div class="coltitle">SAP MM Master Data · C_TS452</div>
+            <div class="prow">
+              <div class="pname"><b>SAP MM Master Data · PT</b><span>Português · 352 p. · 16 × 23 cm</span></div>
+              <div class="pmeta"><span class="pprice">R$ 158,90</span><b class="ppct">34,12%</b></div>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0325S109023468" target="_blank" rel="noopener">Solicitar</a>
+            </div>
+            <div class="prow">
+              <div class="pname"><b>SAP MM Master Data · EN</b><span>Inglês · 336 p. · 16 × 23 cm</span></div>
+              <div class="pmeta"><span class="pprice">R$ 157,90</span><b class="ppct">34,50%</b></div>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0241S109023352" target="_blank" rel="noopener">Solicitar</a>
+            </div>
+            <div class="prow">
+              <div class="pname"><b>SAP MM Master Data · ES</b><span>Espanhol · 358 p. · 16 × 23 cm</span></div>
+              <div class="pmeta"><span class="pprice">R$ 158,90</span><b class="ppct">33,94%</b></div>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0283S109023415" target="_blank" rel="noopener">Solicitar</a>
+            </div>
+          </div>
+        </div>
+        <p class="line-note"><b>Kits por idioma (PT, EN, ES):</b> são dois pedidos separados, um por livro, com 10% de desconto em cada um usando <b>KITPT10</b>, <b>KITEN10</b> ou <b>KITES10</b>. Indique cada livro com o seu link — o percentual configurado já mantém a divisão 50/50 do líquido mesmo com o cupom.</p>
+      </article>
+
+      <article class="linecard">
+        <div class="linehead">
+          <div>
+            <h3>Exam Preps online</h3>
+            <p>eBooks em PDF para treinar um exame específico: 100 questões comentadas, simulado cronometrado de 40 questões, guia de 6 semanas, glossário EN→PT e checklist. Comissão de 50%.</p>
+          </div>
+          <span class="badge-soft live">2 ativos</span>
+        </div>
+        <div>
+          <div class="prow">
+            <div class="pname"><b>SAP MM Exam Prep · C_TS452</b><span>eBook PDF · 100 questões · R$ 127,00</span></div>
+            <div class="pmeta"><span class="pprice">R$ 127,00</span><b class="ppct">50%</b></div>
+            <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0946S109024898" target="_blank" rel="noopener">Solicitar</a>
+          </div>
+          <div class="prow">
+            <div class="pname"><b>SAP EAM Exam Prep · C_TS413</b><span>eBook PDF · 100 questões · R$ 127,00</span></div>
+            <div class="pmeta"><span class="pprice">R$ 127,00</span><b class="ppct">50%</b></div>
+            <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0965S109024969" target="_blank" rel="noopener">Solicitar</a>
+          </div>
+        </div>
+        <p class="line-note">São dois produtos separados, a R$ 127 cada. Para quem vai prestar os dois exames, indique o Exam Kit.</p>
+      </article>
+
+      <article class="linecard">
+        <div class="linehead">
+          <div>
+            <h3>Exam Kit</h3>
+            <p>Curso online com 200 questões comentadas (100 de MM + 100 de EAM), 2 simulados cronometrados, 12 templates XLSX, checklist de 52 pontos, glossário EN→PT de 127 termos e plano de 6 semanas. Comissão de 50%.</p>
+          </div>
+          <span class="badge-soft live">1 ativo</span>
+        </div>
+        <div>
+          <div class="prow">
+            <div class="pname"><b>SAP Master Data Exam Kit · C_TS452 + C_TS413</b><span>Curso online · R$ 197,00</span></div>
+            <div class="pmeta"><span class="pprice">R$ 197,00</span><b class="ppct">50%</b></div>
+            <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3715S108980084" target="_blank" rel="noopener">Solicitar</a>
+          </div>
+        </div>
+        <p class="line-note">Para quem vai prestar os dois exames: 200 questões comentadas, 2 simulados e plano de 6 semanas em um único curso.</p>
+      </article>
+
+      <article class="linecard full">
+        <div class="linehead">
+          <div>
+            <h3>Exam Preps impressos</h3>
+            <p>Versões físicas dos Exam Preps (16 × 23 cm, brochura, 89 e 88 páginas). Os produtos estão em análise na Hotmart; quando forem aprovados, entram no programa com os percentuais abaixo, calculados para dividir o líquido 50/50.</p>
+          </div>
+          <span class="badge-soft soon">Em aprovação</span>
+        </div>
+        <div class="bookcols">
+          <div class="prow">
+            <div class="pname"><b>SAP MM Exam Prep · C_TS452</b><span>Físico · 89 p. · 16 × 23 cm</span></div>
+            <div class="pmeta"><span class="pprice">R$ 147,00</span><b class="ppct muted">41,24% previsto</b></div>
+            <span class="btn-mini muted">Em breve</span>
+          </div>
+          <div class="prow">
+            <div class="pname"><b>SAP EAM Exam Prep · C_TS413</b><span>Físico · 88 p. · 16 × 23 cm</span></div>
+            <div class="pmeta"><span class="pprice">R$ 147,00</span><b class="ppct muted">41,31% previsto</b></div>
+            <span class="btn-mini muted">Em breve</span>
+          </div>
+        </div>
+        <p class="line-note">Preço previsto: R$ 147,00. Os links de afiliação e os criativos entram nesta página assim que a Hotmart liberar os checkouts.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -381,49 +538,53 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
   <div class="wrap">
     <div class="sechead">
       <span class="eyebrow">Para quem vender</span>
-      <h2>Fale com quem já trabalha com SAP e vai prestar a prova.</h2>
-      <p>O kit não ensina SAP do zero. Ele treina a decisão de quem já vive o processo e precisa chegar na prova sabendo se está pronto.</p>
+      <h2>Cada produto tem um público. Fale com o certo.</h2>
+      <p>Exam Preps para quem vai prestar um exame específico; livros para quem quer referência no projeto; Exam Kit para quem vai encarar MM e EAM.</p>
     </div>
     <div class="personas">
       <article class="persona">
-        <span class="ptag">Consultor júnior</span>
-        <h3>1 a 3 anos de SAP</h3>
-        <p>Estudou o módulo, mas ainda não treinou a decisão no formato da prova. Precisa de prática dirigida antes da certificação.</p>
+        <span class="ptag">Vai prestar C_TS452</span>
+        <h3>SAP MM Master Data</h3>
+        <p>Consultor júnior, analista ou key user de MM. Indique o <b>Exam Prep online</b> (R$ 127) para treinar questões e simulado, ou o <b>livro SAP MM Master Data</b> (R$ 157,90–158,90) para consultar no projeto.</p>
       </article>
       <article class="persona">
-        <span class="ptag">Key user</span>
-        <h3>Promovido a analista</h3>
-        <p>Entende o processo da ponta a ponta e quer ganhar repertório de configuração e conceito de dados antes de encarar a prova.</p>
+        <span class="ptag">Vai prestar C_TS413</span>
+        <h3>SAP EAM Master Data</h3>
+        <p>Quem trabalha com ativos, manutenção e localizações funcionais. O <b>Exam Prep online</b> (R$ 127) cobre 100 questões do exame; o <b>livro SAP EAM Master Data</b> (R$ 153,90–154,90) aprofunda o processo.</p>
       </article>
       <article class="persona">
-        <span class="ptag">Troca de módulo</span>
-        <h3>De MM para EAM — ou o inverso</h3>
-        <p>Já conhece um lado e precisa acelerar a leitura do outro, com o mesmo vocabulário que aparece na certificação.</p>
+        <span class="ptag">Vai prestar os dois</span>
+        <h3>Exam Kit</h3>
+        <p>Quem encara C_TS452 e C_TS413 no mesmo ano. O kit reúne 200 questões comentadas, 2 simulados, 12 templates e plano de 6 semanas por R$ 197.</p>
       </article>
       <article class="persona">
-        <span class="ptag">Reprovou</span>
-        <h3>Faltou pouco</h3>
-        <p>Não precisa recomeçar do zero. Precisa treinar questões comentadas, fazer simulado cronometrado e revisar os pontos fracos.</p>
+        <span class="ptag">Referência no projeto</span>
+        <h3>Livros impressos</h3>
+        <p>Quem prefere papel para consultar no dia a dia. Os guias saem em português, inglês e espanhol; os kits por idioma dão 10% em cada livro.</p>
       </article>
     </div>
-    <p class="audience-note"><b>Não é para quem nunca viu SAP.</b> Se o seu público é 100% iniciante, o produto não serve — e é melhor dizer isso do que gerar devolução.</p>
+    <p class="audience-note"><b>Não é para quem nunca viu SAP.</b> Se o seu público é 100% iniciante, os produtos não servem — e é melhor dizer isso do que gerar devolução.</p>
   </div>
 </section>
 
 <section class="block soft" id="ganhos">
   <div class="wrap earn">
     <div class="earn-copy">
-      <span class="eyebrow">Comissão</span>
-      <h2>50% por venda confirmada.</h2>
-      <p>Você recebe pela Hotmart conforme as regras do Programa de Afiliados. Sem custo para indicar, sem estoque e sem prestar suporte do produto: dúvidas sobre o conteúdo vão para o suporte.</p>
-      <p class="earn-fine">A base de cálculo, descontos aplicáveis, prazos e pagamento seguem as regras da Hotmart.</p>
+      <span class="eyebrow">Política de comissão</span>
+      <h2>50% do líquido, em todo o catálogo.</h2>
+      <p>Nos digitais, 50% no Hotmart já divide o líquido 50/50, porque não há custo de produção. Nos impressos, cada título tem um percentual próprio: ele é calculado para que, depois das taxas da Hotmart e do custo de impressão da UICLAP, você e o afiliado fiquem com metade do líquido cada um.</p>
+      <p class="earn-fine">Com os cupons de 10% dos kits, o percentual configurado mantém a divisão 50/50. No preço cheio, o produtor fica com pouco mais de 50% do líquido.</p>
+      <div class="calcbox">
+        <b>Como o percentual é calculado:</b> líquido = preço − taxas da Hotmart (9,9% + R$ 2,49) − custo de impressão. Comissão = 50% do líquido ÷ (preço − taxas). Sem impostos e sem diferença de frete.
+      </div>
     </div>
     <div class="earn-table">
-      <div class="erow head"><span>Cenário</span><span>Comissão ilustrativa*</span></div>
-      <div class="erow"><span>1 venda confirmada</span><b>R$ 98,50*</b></div>
-      <div class="erow"><span>5 vendas confirmadas</span><b>R$ 492,50*</b></div>
-      <div class="erow highlight"><span>10 vendas confirmadas</span><b>R$ 985,00*</b></div>
-      <div class="efoot">*Cenário ilustrativo: 50% sobre o preço cheio de R$ 197 por venda confirmada. A base de cálculo, descontos aplicáveis e o pagamento seguem as regras do Programa de Afiliados da Hotmart.</div>
+      <div class="erow head"><span>Produto</span><span>Comissão do afiliado*</span></div>
+      <div class="erow"><span>Exam Kit · R$ 197 · 50%</span><b>≈ R$ 87,50</b></div>
+      <div class="erow"><span>Exam Prep online · R$ 127 · 50%</span><b>≈ R$ 55,97</b></div>
+      <div class="erow"><span>Livro EAM/MM · 33,94% a 35,31%</span><b>≈ R$ 48</b></div>
+      <div class="erow highlight"><span>Exam Prep físico · 41,24% a 41,31%</span><b>≈ R$ 54</b></div>
+      <div class="efoot">*Valores de referência com taxa Hotmart de 9,9% + R$ 2,49 por venda aprovada. A base de cálculo, cupons, prazos e pagamento seguem as regras do Programa de Afiliados da Hotmart.</div>
     </div>
   </div>
 </section>
@@ -432,48 +593,70 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
   <div class="wrap">
     <div class="sechead">
       <span class="eyebrow">Biblioteca de conteúdo</span>
-      <h2>Imagens prontas para feed, story, LinkedIn e e-mail.</h2>
-      <p>Baixe, publique com o seu link de afiliado e adapte a legenda ao seu tom. As peças seguem a identidade do produto e não prometem aprovação.</p>
+      <h2>Imagens prontas para cada linha do catálogo.</h2>
+      <p>Posts, stories e capas para divulgar livros, Exam Preps e Exam Kit com o seu link. Baixe, publique e adapte a legenda ao seu tom.</p>
     </div>
     <div class="libgrid">
       <article class="libcard">
-        <div class="libthumb"><img src="afiliados/prev-feed.jpg" alt="Prévia do post de feed com o título Pare de estudar teoria e uma questão comentada de C_TS452" width="460" height="575" loading="lazy"></div>
-        <h3>Post de feed</h3>
+        <div class="libthumb"><img src="afiliados/prev-livros-feed.jpg" alt="Prévia do post de feed com os guias SAP MM Master Data e SAP EAM Master Data" width="460" height="575" loading="lazy"></div>
+        <h3>Livros impressos · feed</h3>
+        <p class="libmeta">JPG · 1080 × 1350 px · LinkedIn e Instagram</p>
+        <a class="btn" href="afiliados/livros-feed-1080x1350.jpg" download>Baixar imagem</a>
+      </article>
+      <article class="libcard">
+        <div class="libthumb"><img src="afiliados/prev-livros-story.jpg" alt="Prévia do story dos guias SAP MM Master Data e SAP EAM Master Data" width="300" height="533" loading="lazy"></div>
+        <h3>Livros impressos · story</h3>
+        <p class="libmeta">JPG · 1080 × 1920 px · vertical com CTA</p>
+        <a class="btn" href="afiliados/livros-story-1080x1920.jpg" download>Baixar imagem</a>
+      </article>
+      <article class="libcard">
+        <div class="libthumb"><img src="afiliados/prev-exam-prep-feed.jpg" alt="Prévia do post de feed dos Exam Preps de C_TS452 e C_TS413" width="460" height="575" loading="lazy"></div>
+        <h3>Exam Preps · feed</h3>
+        <p class="libmeta">JPG · 1080 × 1350 px · LinkedIn e Instagram</p>
+        <a class="btn" href="afiliados/exam-prep-feed-1080x1350.jpg" download>Baixar imagem</a>
+      </article>
+      <article class="libcard">
+        <div class="libthumb"><img src="afiliados/prev-exam-prep-story.jpg" alt="Prévia do story dos Exam Preps com questão comentada de C_TS413" width="300" height="533" loading="lazy"></div>
+        <h3>Exam Preps · story</h3>
+        <p class="libmeta">JPG · 1080 × 1920 px · vertical com CTA</p>
+        <a class="btn" href="afiliados/exam-prep-story-1080x1920.jpg" download>Baixar imagem</a>
+      </article>
+      <article class="libcard">
+        <div class="libthumb"><img src="afiliados/prev-feed.jpg" alt="Prévia do post de feed do Exam Kit com questão comentada de C_TS452" width="460" height="575" loading="lazy"></div>
+        <h3>Exam Kit · feed</h3>
         <p class="libmeta">JPG · 1080 × 1350 px · LinkedIn e Instagram</p>
         <a class="btn" href="afiliados/feed-1080x1350.jpg" download>Baixar imagem</a>
       </article>
       <article class="libcard">
-        <div class="libthumb"><img src="afiliados/prev-story.jpg" alt="Prévia do story com a pergunta Você estuda SAP há meses e ainda não sabe se está pronto para a prova" width="300" height="533" loading="lazy"></div>
-        <h3>Story / Reels</h3>
+        <div class="libthumb"><img src="afiliados/prev-story.jpg" alt="Prévia do story do Exam Kit com questão comentada de C_TS413" width="300" height="533" loading="lazy"></div>
+        <h3>Exam Kit · story</h3>
         <p class="libmeta">JPG · 1080 × 1920 px · vertical com CTA</p>
         <a class="btn" href="afiliados/story-1080x1920.jpg" download>Baixar imagem</a>
       </article>
       <article class="libcard">
         <div class="libthumb"><img src="afiliados/prev-vertical.jpg" alt="Capa vertical do Exam Kit" width="340" height="453" loading="lazy"></div>
-        <h3>Capa vertical</h3>
+        <h3>Exam Kit · capa vertical</h3>
         <p class="libmeta">PNG · 1200 × 1600 px · story e post vertical</p>
         <a class="btn" href="capa_vertical.png" download>Baixar imagem</a>
       </article>
       <article class="libcard">
         <div class="libthumb"><img src="afiliados/prev-quadrada.jpg" alt="Capa quadrada do Exam Kit" width="460" height="460" loading="lazy"></div>
-        <h3>Capa quadrada</h3>
+        <h3>Exam Kit · capa quadrada</h3>
         <p class="libmeta">PNG · 1200 × 1200 px · feed e miniatura</p>
         <a class="btn" href="capa_quadrada.png" download>Baixar imagem</a>
       </article>
       <article class="libcard">
-        <div class="libthumb"><img src="afiliados/prev-banner.jpg" alt="Banner do Exam Kit para LinkedIn e e-mail" width="620" height="324" loading="lazy"></div>
-        <h3>Banner horizontal</h3>
+        <div class="libthumb"><img src="afiliados/prev-banner.jpg" alt="Banner horizontal do Exam Kit" width="620" height="324" loading="lazy"></div>
+        <h3>Exam Kit · banner horizontal</h3>
         <p class="libmeta">PNG · 1200 × 628 px · LinkedIn, e-mail e blog</p>
         <a class="btn" href="banner_afiliado.png" download>Baixar imagem</a>
       </article>
-      <article class="libcard">
-        <div class="libthumb"><div class="docthumb" aria-hidden="true"><span>Kit afiliado</span><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-        <h3>Kit completo em texto</h3>
-        <p class="libmeta">Markdown · posts, e-mail, WhatsApp, roteiro e regras</p>
-        <a class="btn" href="KIT_AFILIADO.md" download>Baixar KIT_AFILIADO.md</a>
-      </article>
     </div>
-    <p class="libnote">Dica: altere a legenda, mas mantenha o preço (R$ 197), a garantia (7 dias) e o aviso de material independente. Não invente desconto nem prometa aprovação.</p>
+    <div class="kitbar">
+      <div><b>Kit completo em texto</b><span>Posts, e-mails, WhatsApp, roteiro de story e regras para divulgar todas as linhas do catálogo.</span></div>
+      <a class="btn" href="KIT_AFILIADO.md" download>Baixar KIT_AFILIADO.md</a>
+    </div>
+    <p class="libnote">Dica: altere a legenda, mas mantenha preços, garantia (7 dias) e o aviso de material independente. Não invente desconto nem prometa aprovação.</p>
   </div>
 </section>
 
@@ -482,11 +665,18 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
     <div class="sechead">
       <span class="eyebrow">Textos prontos</span>
       <h2>Copie, ajuste ao seu tom e publique.</h2>
-      <p>Três posts para LinkedIn, um e-mail para a base, uma mensagem de WhatsApp e um roteiro de story de 30 segundos. Troque os campos entre colchetes pelo seu nome e pelo seu link de afiliado.</p>
+      <p>Posts para LinkedIn, e-mails, WhatsApp e roteiro de story para cada linha do catálogo. Troque os campos entre colchetes pelo seu nome e pelo seu link de afiliado.</p>
+    </div>
+
+    <div class="copytools">
+      <div>
+        <span class="eyebrow">Exam Kit</span>
+        <h3 class="subhead">Três posts para LinkedIn</h3>
+      </div>
     </div>
     <div class="posts">
       <article class="postcard">
-        <span class="ptag">Post 1 · LinkedIn</span>
+        <span class="ptag">Post 1 · LinkedIn · Exam Kit</span>
         <h3>A dor</h3>
         <div class="copytext" id="copy-li1">A maioria das pessoas que reprova na certificação SAP não reprova por falta de conteúdo.
 
@@ -502,7 +692,7 @@ Link nos comentários.</div>
         <button class="copybtn" type="button" data-copy="copy-li1">Copiar post</button>
       </article>
       <article class="postcard">
-        <span class="ptag">Post 2 · LinkedIn</span>
+        <span class="ptag">Post 2 · LinkedIn · Exam Kit</span>
         <h3>O produto</h3>
         <div class="copytext" id="copy-li2">C_TS452 e C_TS413 não testam se você leu o módulo. Testam se você decide rápido, no formato certo, com o vocabulário certo.
 
@@ -521,7 +711,7 @@ Link nos comentários.</div>
         <button class="copybtn" type="button" data-copy="copy-li2">Copiar post</button>
       </article>
       <article class="postcard">
-        <span class="ptag">Post 3 · LinkedIn</span>
+        <span class="ptag">Post 3 · LinkedIn · Exam Kit</span>
         <h3>Autoridade</h3>
         <div class="copytext" id="copy-li3">O erro que mais vejo em quem vai prestar C_TS452: estudar a transação e não o conceito de dados.
 
@@ -537,13 +727,80 @@ Comenta "KIT" que eu te mando o link.</div>
     <div class="copysec">
       <div class="copytools">
         <div>
+          <span class="eyebrow">Livros, kits e Exam Preps</span>
+          <h3 class="subhead">Mais três posts para LinkedIn</h3>
+        </div>
+      </div>
+      <div class="posts">
+        <article class="postcard">
+          <span class="ptag">Post 4 · LinkedIn · Livros</span>
+          <h3>O dado antes da transação</h3>
+          <div class="copytext" id="copy-li4">O erro que mais vejo em projeto de SAP não é de transação. É de dado mestre.
+
+Um cadastro incompleto vira estoque negativo, MRP gerando necessidade fantasma, relatório que ninguém confia.
+
+Eu escrevi dois guias de referência para consultar no dia a dia:
+
+- SAP MM Master Data (C_TS452): compra, estoque e planejamento
+- SAP EAM Master Data (C_TS413): ativos, manutenção e localizações funcionais
+
+Edições em português, inglês e espanhol, impressas sob demanda.
+
+Material independente, sem vínculo com a SAP.
+
+Link nos comentários.</div>
+          <button class="copybtn" type="button" data-copy="copy-li4">Copiar post</button>
+        </article>
+        <article class="postcard">
+          <span class="ptag">Post 5 · LinkedIn · Exam Preps</span>
+          <h3>Um exame por vez</h3>
+          <div class="copytext" id="copy-li5">Se o seu próximo exame é C_TS452 (MM) ou C_TS413 (EAM), tem uma diferença entre estudar o módulo e treinar a questão.
+
+O Exam Prep de cada exame traz:
+
+- 100 questões comentadas
+- simulado cronometrado de 40 questões
+- guia de estudo de 6 semanas
+- glossário EN→PT e checklist de auditoria
+
+É um PDF, R$ 127 por exame, com acesso imediato.
+
+Material independente, em português, sem promessa de aprovação.
+
+Link nos comentários.</div>
+          <button class="copybtn" type="button" data-copy="copy-li5">Copiar post</button>
+        </article>
+        <article class="postcard">
+          <span class="ptag">Post 6 · LinkedIn · Livros e kits</span>
+          <h3>Três idiomas, dois guias</h3>
+          <div class="copytext" id="copy-li6">Os guias SAP MM Master Data e SAP EAM Master Data estão disponíveis em três idiomas: português, inglês e espanhol.
+
+Para quem quer os dois no papel, os kits por idioma saem com 10% de desconto em cada livro:
+
+- KITPT10 (português)
+- KITEN10 (inglês)
+- KITES10 (espanhol)
+
+São dois pedidos separados, um para cada guia.
+
+Material independente, sem vínculo com a SAP.
+
+Link nos comentários.</div>
+          <button class="copybtn" type="button" data-copy="copy-li6">Copiar post</button>
+        </article>
+      </div>
+    </div>
+
+    <div class="copysec">
+      <div class="copytools">
+        <div>
           <span class="eyebrow">E-mail e WhatsApp</span>
           <h3 class="subhead">Mensagens curtas para a base e para o direct.</h3>
         </div>
       </div>
       <div class="msgrid">
         <article class="msgcard">
-          <span class="ptag">E-mail</span>
+          <span class="ptag">E-mail · Exam Kit</span>
           <h3>Convite para a base</h3>
           <p class="subject">Assunto: <b>200 questões para C_TS452 e C_TS413</b></p>
           <div class="copytext" id="copy-email">Olá, [nome].
@@ -566,11 +823,40 @@ Um abraço,
           <button class="copybtn" type="button" data-copy="copy-email">Copiar e-mail</button>
         </article>
         <article class="msgcard">
-          <span class="ptag">WhatsApp</span>
+          <span class="ptag">WhatsApp · Exam Kit</span>
           <h3>Mensagem direta</h3>
           <p class="subject">Para leads e contatos que já têm relação com você</p>
           <div class="copytext" id="copy-whats">Fala, [nome]. Montei um kit de prática para C_TS452 e C_TS413: 200 questões comentadas, 2 simulados e 12 templates. Se você está pensando em tirar a certificação este ano, acho que te ajuda. Te mando o link?</div>
           <button class="copybtn" type="button" data-copy="copy-whats">Copiar mensagem</button>
+        </article>
+        <article class="msgcard">
+          <span class="ptag">E-mail · Livros e Exam Preps</span>
+          <h3>Para a base que quer certificar</h3>
+          <p class="subject">Assunto: <b>Guias e Exam Preps para C_TS452 e C_TS413</b></p>
+          <div class="copytext" id="copy-email2">Olá, [nome].
+
+Se você está se preparando para a certificação de SAP MM ou EAM, sabe que a parte difícil não é ler o módulo — é chegar na prova com o conceito e a prática no lugar.
+
+A série SAP Master Data tem:
+
+- Exam Preps online por exame: 100 questões comentadas, simulado cronometrado e guia de 6 semanas — R$ 127 cada
+- Guias SAP MM Master Data e SAP EAM Master Data impressos, em português, inglês e espanhol
+- Exam Kit completo, com 200 questões e 2 simulados — R$ 197
+
+É material independente, em português, sem vínculo com a SAP.
+
+[seu link de afiliado]
+
+Um abraço,
+[seu nome]</div>
+          <button class="copybtn" type="button" data-copy="copy-email2">Copiar e-mail</button>
+        </article>
+        <article class="msgcard">
+          <span class="ptag">WhatsApp · Livros e Exam Preps</span>
+          <h3>Mensagem direta</h3>
+          <p class="subject">Para quem vai prestar um exame específico</p>
+          <div class="copytext" id="copy-whats2">Fala, [nome]. A série SAP Master Data tem Exam Prep de C_TS452 (MM) e de C_TS413 (EAM) por R$ 127 cada, com 100 questões comentadas e simulado. Também tem os guias impressos e o Exam Kit completo. Se você está pensando em certificar, te mando o link?</div>
+          <button class="copybtn" type="button" data-copy="copy-whats2">Copiar mensagem</button>
         </article>
       </div>
     </div>
@@ -578,7 +864,7 @@ Um abraço,
     <article class="storycard">
       <div class="storyhead">
         <div>
-          <span class="ptag">Story / Reels · 30s</span>
+          <span class="ptag">Story / Reels · 30s · Exam Kit</span>
           <h3>Roteiro cena a cena</h3>
         </div>
         <button class="copybtn" type="button" data-copy="copy-story">Copiar roteiro</button>
@@ -594,6 +880,26 @@ Um abraço,
 15–25s: Eu juntei 200 questões comentadas, 2 simulados e 12 templates num kit.
 25–30s: Link na bio. Material independente, sem promessa de aprovação.</div>
     </article>
+
+    <article class="storycard">
+      <div class="storyhead">
+        <div>
+          <span class="ptag">Story / Reels · 30s · Exam Preps e livros</span>
+          <h3>Roteiro cena a cena</h3>
+        </div>
+        <button class="copybtn" type="button" data-copy="copy-story2">Copiar roteiro</button>
+      </div>
+      <div class="timeline">
+        <div class="tl"><b>0–5s</b><span>Você estuda SAP há meses e ainda não sabe se está pronto para a prova?</span></div>
+        <div class="tl"><b>5–15s</b><span>O problema não é conteúdo. É prática no formato da prova: cenário, inglês e tempo.</span></div>
+        <div class="tl"><b>15–25s</b><span>Para C_TS452 e C_TS413, o Exam Prep tem 100 questões comentadas, simulado e guia de 6 semanas. R$ 127 cada.</span></div>
+        <div class="tl"><b>25–30s</b><span>Link na bio. Material independente, sem promessa de aprovação.</span></div>
+      </div>
+      <div class="sr-only" id="copy-story2">0–5s: Você estuda SAP há meses e ainda não sabe se está pronto para a prova?
+5–15s: O problema não é conteúdo. É prática no formato da prova: cenário, inglês e tempo.
+15–25s: Para C_TS452 e C_TS413, o Exam Prep tem 100 questões comentadas, simulado e guia de 6 semanas. R$ 127 cada.
+25–30s: Link na bio. Material independente, sem promessa de aprovação.</div>
+    </article>
   </div>
 </section>
 
@@ -602,14 +908,16 @@ Um abraço,
     <div class="sechead">
       <span class="eyebrow">Objeções comuns</span>
       <h2>Respostas prontas para o que o cliente pergunta.</h2>
-      <p>Use com transparência: o kit não promete aprovação, não é oficial da SAP e não substitui o curso. Ele treina a decisão no formato da prova.</p>
+      <p>Use com transparência: os produtos não prometem aprovação, não são oficiais da SAP e não substituem o curso. Livros, Exam Preps e Exam Kit servem para treinar prática e referência.</p>
     </div>
     <div class="objgrid">
-      <article class="obj"><div class="q">“É caro.”</div><p class="a">“Um retake custa US$ 250. O kit custa R$ 197 e você usa antes de marcar a prova.”</p></article>
-      <article class="obj"><div class="q">“Já tenho o curso da SAP.”</div><p class="a">“O curso ensina. O kit treina a decisão no formato da prova. São coisas diferentes.”</p></article>
+      <article class="obj"><div class="q">“É caro.”</div><p class="a">“Um retake custa US$ 250. O Exam Prep custa R$ 127, o livro impresso a partir de R$ 153,90 e o Exam Kit R$ 197 — e você usa antes de marcar a prova.”</p></article>
+      <article class="obj"><div class="q">“Já tenho o curso da SAP.”</div><p class="a">“O curso ensina. O Exam Prep e o Exam Kit treinam a decisão no formato da prova. São coisas diferentes.”</p></article>
       <article class="obj"><div class="q">“As questões são oficiais?”</div><p class="a">“Não. São originais, no formato da prova. Nenhuma é copiada do exame.”</p></article>
-      <article class="obj"><div class="q">“Garante aprovação?”</div><p class="a">“Não. Nenhum material honesto garante. O kit reduz o tempo até você saber que está pronto.”</p></article>
+      <article class="obj"><div class="q">“Garante aprovação?”</div><p class="a">“Não. Nenhum material honesto garante. O material reduz o tempo até você saber que está pronto.”</p></article>
       <article class="obj"><div class="q">“Serve para iniciante?”</div><p class="a">“Não. É para quem já tem contato com SAP e vai prestar a certificação.”</p></article>
+      <article class="obj"><div class="q">“Livro impresso demora para chegar?”</div><p class="a">“A UICLAP imprime sob demanda e envia pelos Correios. O prazo e o frete aparecem no checkout, calculados para o CEP.”</p></article>
+      <article class="obj"><div class="q">“Por que o impresso custa mais que o eBook?”</div><p class="a">“O eBook é PDF imediato; o impresso é produzido sob demanda, com custo de impressão e envio. São formatos diferentes.”</p></article>
     </div>
   </div>
 </section>
@@ -637,11 +945,15 @@ Um abraço,
       <div class="faq">
         <details open>
           <summary>Como solicito a afiliação?</summary>
-          <p>Pelo <a href="https://affiliate.hotmart.com/affiliate-recruiting/view/3715S108980084" target="_blank" rel="noopener">link de recrutamento na Hotmart</a>. A aprovação, o seu link de divulgação e o acompanhamento de vendas ficam na própria plataforma.</p>
+          <p>Cada produto ativo tem a sua página de recrutamento na Hotmart — os links estão na seção <a href="#produtos">Produtos e comissões</a>. A afiliação é de 1 clique para PF e PJ, e o seu link de divulgação aparece na própria Hotmart.</p>
         </details>
         <details>
           <summary>Como recebo a comissão?</summary>
-          <p>A comissão é de 50% por venda confirmada. A Hotmart processa o pagamento conforme as regras e o calendário do Programa de Afiliados.</p>
+          <p>Os digitais (Exam Kit e Exam Preps online) pagam 50% por venda confirmada. Nos impressos, cada título tem um percentual próprio, calculado para dividir o líquido 50/50 depois das taxas da Hotmart e do custo da UICLAP. A Hotmart processa o pagamento conforme as regras e o calendário do Programa de Afiliados.</p>
+        </details>
+        <details>
+          <summary>O que é o líquido?</summary>
+          <p>É o que sobra do preço depois das taxas da Hotmart (9,9% + R$ 2,49) e, nos impressos, do custo de impressão. A comissão do afiliado e o que fica com o produtor são calculados para dividir esse valor em partes iguais. Impostos e diferenças de frete não entram nessa conta.</p>
         </details>
         <details>
           <summary>Posso adaptar os textos e as imagens?</summary>
@@ -649,7 +961,7 @@ Um abraço,
         </details>
         <details>
           <summary>O material é oficial da SAP?</summary>
-          <p>Não. O Exam Kit é material independente, sem vínculo com a SAP. SAP, S/4HANA, C_TS452 e C_TS413 são marcas da SAP SE.</p>
+          <p>Não. A série SAP Master Data é material independente, sem vínculo com a SAP. SAP, S/4HANA, C_TS452 e C_TS413 são marcas da SAP SE.</p>
         </details>
       </div>
     </div>
@@ -660,10 +972,10 @@ Um abraço,
   <div class="wrap inner">
     <div>
       <span class="eyebrow on-dark">Afiliados</span>
-      <h2>Pronto para indicar o Exam Kit?</h2>
-      <p>A afiliação é feita pela Hotmart. Depois de aprovado, você recebe o seu link e já pode usar os materiais desta página.</p>
+      <h2>Escolha um produto. Ou indique o catálogo inteiro.</h2>
+      <p>A afiliação é de 1 clique em cada produto, pela Hotmart. Depois de afiliado, você recebe o seu link e já pode usar os textos e imagens desta página.</p>
     </div>
-    <a class="btn primary" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3715S108980084" target="_blank" rel="noopener">Solicitar afiliação na Hotmart <span aria-hidden="true">→</span></a>
+    <a class="btn primary" href="#produtos">Ver produtos e comissões <span aria-hidden="true">↑</span></a>
   </div>
 </section>
 </main>

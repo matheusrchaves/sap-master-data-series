@@ -10,7 +10,7 @@ Site publicado (GitHub Pages): **https://matheusrchaves.github.io/sap-master-dat
 | `exam-kit.html` | Página de vendas do SAP Master Data Exam Kit (C_TS452 + C_TS413) |
 | `catalogo.html` | Redireciona para a página inicial (link antigo do catálogo) |
 | `livros.html` | Kits por idioma com cupons KITPT10 / KITEN10 / KITES10 |
-| `afiliados.html` | Programa de afiliados: comissão de 50%, produto, público, ganhos, biblioteca de imagens, textos prontos, objeções, regras e FAQ |
+| `afiliados.html` | Programa de afiliados do catálogo: 9 produtos ativos (livros, Exam Preps e Exam Kit), percentuais por produto, regras de comissão, biblioteca de imagens, textos prontos, objeções, regras e FAQ |
 | `catalogo/`, `livros/` | Capas otimizadas para web |
 
 ## Sobre
@@ -25,4 +25,4 @@ O repositório antigo `sap-exam-kit` mantém apenas páginas de redirecionamento
 
 `favicon.png`, `catalogo/og-image.jpg` (Open Graph 1200×630), `robots.txt`, `sitemap.xml` e `404.html` próprio.
 
-`afiliados/` guarda os criativos em JPG (feed 1080×1350 e story 1080×1920) com miniaturas de prévia; `KIT_AFILIADO.md` é o kit em texto para baixar.
+`afiliados/` guarda os criativos em JPG (feed 1080×1350 e story 1080×1920) de livros, Exam Preps e Exam Kit, com miniaturas de prévia; `KIT_AFILIADO.md` é o kit em texto para baixar.
