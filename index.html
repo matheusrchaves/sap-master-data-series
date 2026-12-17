@@ -12,7 +12,7 @@
 <style>
 :root{
   --navy:#0A1A3E; --navy-2:#0F2A5C; --royal:#024C9E; --cyan:#3FB9E8;
-  --ink:#14213D; --slate:#44546F; --muted:#6B7A90;
+  --ink:#14213D; --slate:#44546F; --muted:#5C6B82;
   --line:#D9E2EF; --line-soft:#E7EDF6; --bg:#F4F7FB; --soft:#EEF4FB; --white:#fff;
   --maxw:1160px;
 }
@@ -86,9 +86,9 @@ section[id],div[id]{scroll-margin-top:76px}
 .path:first-child{padding-left:0;border-left:0}
 .path:last-child{padding-right:0}
 .path-n{font-size:11.5px;font-weight:800;letter-spacing:.16em;color:var(--royal);font-variant-numeric:tabular-nums}
-.path h3{font-size:19.5px;letter-spacing:-.015em;color:var(--navy);margin:10px 0 8px}
+.path h2{font-size:19.5px;letter-spacing:-.015em;color:var(--navy);margin:10px 0 8px}
 .path p{font-size:14px;color:var(--slate);line-height:1.55}
-.path a{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-size:13px;font-weight:800;color:var(--royal);text-decoration:none;letter-spacing:.01em}
+.path a{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:6px 0;font-size:13px;font-weight:800;color:var(--royal);text-decoration:none;letter-spacing:.01em}
 .path a:hover{text-decoration:underline}
 .path a span{transition:transform .16s ease}
 .path a:hover span{transform:translateY(3px)}
@@ -124,6 +124,12 @@ table.cat{width:100%;border-collapse:collapse;min-width:780px}
 .topics li:before{content:"";position:absolute;left:0;top:.36em;width:9px;height:5px;border-left:2px solid var(--royal);border-bottom:2px solid var(--royal);transform:rotate(-45deg)}
 .book .eds{margin-top:auto;padding-top:18px;margin-top:22px;border-top:1px solid var(--line-soft);display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--muted)}
 .book .eds b{color:var(--navy);font-weight:800}
+.eds a{display:inline-flex;align-items:baseline;gap:4px;color:var(--muted);text-decoration:none;border-bottom:1px dashed rgba(76,110,160,.45);padding:3px 0}
+.eds a:hover{color:var(--royal);border-bottom-color:var(--royal)}
+.eds a b{color:var(--navy)}
+.booknote{margin:14px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6}
+.booknote a{color:var(--royal);font-weight:700;text-decoration:none}
+.booknote a:hover{text-decoration:underline}
 
 /* kits */
 .kits{margin-top:56px;padding-top:46px;border-top:1px solid var(--line)}
@@ -173,7 +179,7 @@ table.cat{width:100%;border-collapse:collapse;min-width:780px}
 .prep-note{margin:12px 0 0;font-size:12px;color:var(--muted);line-height:1.5}
 .preps-foot{margin:26px 0 0;display:flex;justify-content:space-between;gap:14px 30px;flex-wrap:wrap;align-items:center;padding-top:22px;border-top:1px solid var(--line)}
 .preps-foot p{font-size:13px;color:var(--muted);max-width:760px}
-.preps-foot a{font-size:13px;font-weight:800;color:var(--royal);text-decoration:none;white-space:nowrap}
+.preps-foot a{font-size:13px;font-weight:800;color:var(--royal);text-decoration:none;white-space:nowrap;padding:6px 0}
 .preps-foot a:hover{text-decoration:underline}
 
 /* exam kit dark */
@@ -202,7 +208,15 @@ table.cat{width:100%;border-collapse:collapse;min-width:780px}
 .bump{position:relative;z-index:1;margin:8px 0 0;padding:18px 22px;border:1px solid rgba(63,185,232,.28);background:rgba(63,185,232,.07);border-radius:14px;font-size:14px;color:#C7D6EA;line-height:1.55}
 .bump b{color:#fff}
 .darkfoot{padding-bottom:44px}
-.kitlink{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:#7DD3FC;font-size:14px;font-weight:800;text-decoration:none}
+.authorcard{display:grid;grid-template-columns:1.35fr .65fr;gap:36px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0}
+.authorcard h2{font-size:26px;letter-spacing:-.02em;color:var(--navy);margin:8px 0 10px}
+.authorcard p{font-size:15px;color:var(--slate);line-height:1.65;max-width:640px}
+.astats{display:grid;gap:12px;align-content:center}
+.astats div{border-left:2px solid var(--cyan);padding-left:14px}
+.astats b{display:block;font-size:26px;letter-spacing:-.02em;color:var(--navy);line-height:1.1}
+.astats span{font-size:12px;color:var(--muted);font-weight:600}
+@media (max-width:760px){.authorcard{grid-template-columns:1fr;gap:22px}}
+.kitlink{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:6px 0;color:#7DD3FC;font-size:14px;font-weight:800;text-decoration:none}
 .kitlink:hover{color:#fff;text-decoration:underline}
 
 /* faq */
@@ -224,7 +238,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
 .foot b{color:var(--navy)}
 .fdis{max-width:640px;margin-top:6px;line-height:1.62}
 .flinks{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;align-items:flex-start}
-.flinks a{color:var(--royal);text-decoration:none}
+.flinks a{color:var(--royal);text-decoration:none;padding:6px 0}
 .flinks a:hover{text-decoration:underline}
 
 /* responsive */
@@ -233,7 +247,10 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
   .hero-art{max-width:400px}
 }
 @media (max-width:980px){
-  .mainnav{display:none}
+  .topin{flex-wrap:wrap;height:auto;padding:9px 0 7px;gap:6px 14px}
+  .mainnav{display:flex;width:100%;overflow-x:auto;gap:18px;font-size:12.5px;white-space:nowrap;padding:1px 0 2px;scrollbar-width:none}
+  .mainnav::-webkit-scrollbar{display:none}
+  .mainnav a{flex:0 0 auto;padding:6px 0}
   .hero{padding:64px 0 70px}
   .heroin{grid-template-columns:1fr}
   .hero-art{max-width:400px;justify-self:start;margin-top:8px}
@@ -265,7 +282,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
   details.faq .a{padding-right:0}
 }
 
-@media (max-width:760px){
+@media (max-width:840px){
   .tscroll{overflow:visible}
   table.cat{display:block;min-width:0}
   .cat thead{display:none}
@@ -289,6 +306,20 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
 }
 </style>
 <link rel="canonical" href="https://matheusrchaves.github.io/sap-master-data-series/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SAP Master Data Series">
+<meta property="og:title" content="SAP Master Data Series — livros, Exam Preps e Exam Kit">
+<meta property="og:description" content="Guias de referência, Exam Preps e o Exam Kit para as certificações SAP C_TS452 (MM) e C_TS413 (EAM). Livros impressos em PT/EN/ES, questões comentadas, simulados e plano de 6 semanas.">
+<meta property="og:url" content="https://matheusrchaves.github.io/sap-master-data-series/">
+<meta property="og:image" content="https://matheusrchaves.github.io/sap-master-data-series/catalogo/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SAP Master Data Series — livros, Exam Preps e Exam Kit">
+<meta name="twitter:description" content="Guias de referência, Exam Preps e o Exam Kit para as certificações SAP C_TS452 (MM) e C_TS413 (EAM).">
+<meta name="twitter:image" content="https://matheusrchaves.github.io/sap-master-data-series/catalogo/og-image.jpg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 </head>
 <body>
 
@@ -305,6 +336,8 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
     </nav>
   </div>
 </header>
+
+<main>
 <section class="hero">
   <div class="wrap heroin">
     <div>
@@ -317,11 +350,11 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
       </div>
       <div class="hero-meta">
         <span>Pagamento pela Hotmart</span>
-        <span>Até 12x no cartão</span>
+        <span>Até 12x com taxas</span>
         <span>Garantia de 7 dias</span>
       </div>
     </div>
-    <div class="hero-art" aria-label="Capas dos produtos da série">
+    <div class="hero-art">
       <figure class="a1"><img src="catalogo/capa-eam-pt.jpg" alt="Livro SAP EAM Master Data, edição em português" width="420" height="594"></figure>
       <figure class="a2"><img src="catalogo/exam-prep-mm.jpg" alt="Exam Prep C_TS452, capa" width="720" height="720"></figure>
       <figure class="a3"><img src="catalogo/capa-mm-pt.jpg" alt="Livro SAP MM Master Data, edição em português" width="420" height="594"></figure>
@@ -334,19 +367,19 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
   <div class="wrap">
     <article class="path">
       <div class="path-n">01</div>
-      <h3>Entender o módulo a fundo</h3>
+      <h2>Entender o módulo a fundo</h2>
       <p>Os livros <b>EAM</b> e <b>MM Master Data</b> explicam o modelo de dados, a configuração e a operação — com transações, tabelas e diagramas.</p>
       <a href="#livros">Livros impressos <span aria-hidden="true">↓</span></a>
     </article>
     <article class="path">
       <div class="path-n">02</div>
-      <h3>Treinar para um exame específico</h3>
+      <h2>Treinar para um exame específico</h2>
       <p>O <b>Exam Prep</b> de cada certificação traz 100 questões comentadas, simulado cronometrado e um plano de 6 semanas.</p>
       <a href="#exam-prep">Exam Preps <span aria-hidden="true">↓</span></a>
     </article>
     <article class="path">
       <div class="path-n">03</div>
-      <h3>Preparação completa dos dois exames</h3>
+      <h2>Preparação completa dos dois exames</h2>
       <p>O <b>Exam Kit</b> reúne 200 questões, 2 simulados, 12 templates operacionais, guia, glossário e checklist.</p>
       <a href="#exam-kit">Exam Kit <span aria-hidden="true">↓</span></a>
     </article>
@@ -452,7 +485,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
           <li>Notificações, ordens, liquidação e custos</li>
           <li>Classificação, material de reposição e indicadores</li>
         </ul>
-        <div class="eds"><span><b>Português</b> · 302 p. · R$ 154,90</span><span><b>English</b> · 296 p. · R$ 153,90</span><span><b>Español</b> · 301 p. · R$ 154,90</span></div>
+        <div class="eds"><a href="livros.html#pt"><b>Português</b> · 302 p. · R$ 154,90</a><a href="livros.html#en"><b>English</b> · 296 p. · R$ 153,90</a><a href="livros.html#es"><b>Español</b> · 301 p. · R$ 154,90</a></div>
       </article>
 
       <article class="book">
@@ -471,9 +504,11 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
           <li>Estoque, movimentos, avaliação e Material Ledger</li>
           <li>MRP clássico e MRP Live, recebimento, MIRO e o erro M8147</li>
         </ul>
-        <div class="eds"><span><b>Português</b> · 352 p. · R$ 158,90</span><span><b>English</b> · 336 p. · R$ 157,90</span><span><b>Español</b> · 358 p. · R$ 158,90</span></div>
+        <div class="eds"><a href="livros.html#pt"><b>Português</b> · 352 p. · R$ 158,90</a><a href="livros.html#en"><b>English</b> · 336 p. · R$ 157,90</a><a href="livros.html#es"><b>Español</b> · 358 p. · R$ 158,90</a></div>
       </article>
     </div>
+
+    <p class="booknote">Cada edição tem checkout próprio em <a href="livros.html">livros.html</a>: dá para comprar um livro só — e o cupom do idioma dá 10% também no livro avulso.</p>
 
     <div class="kits" id="kits">
       <div class="kits-head">
@@ -526,7 +561,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
           <a class="btn line" href="livros.html#es">Montar o kit em espanhol <span class="arr" aria-hidden="true">→</span></a>
         </article>
       </div>
-      <p class="fine">O desconto de 10% vale para cada livro do kit, comprado separadamente com o mesmo código. São dois pedidos: a Hotmart fatura e envia cada livro individualmente. Os livros são produzidos sob demanda pela UICLAP (prazo de produção de até 7 dias úteis, somado ao prazo de transporte). Frete calculado no checkout.</p>
+      <p class="fine">O desconto de 10% vale para cada livro do kit, comprado separadamente com o mesmo código. São dois pedidos: a Hotmart fatura e envia cada livro individualmente, com frete calculado em cada pedido. Os livros são produzidos sob demanda pela UICLAP (prazo de produção de até 7 dias úteis, somado ao prazo de transporte). Frete calculado no checkout.</p>
     </div>
   </div>
 </section>
@@ -555,8 +590,8 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
           <li><b>Glossário EN → PT</b> e checklist de auditoria de dados mestre</li>
         </ul>
         <div class="prep-buy">
-          <a class="buybtn online" href="https://pay.hotmart.com/A109024877T?sck=catalogo" target="_blank" rel="noopener"><small>Online · PDF</small><strong>R$ 127</strong></a>
-          <a class="buybtn print" href="https://pay.hotmart.com/F109025064E?sck=catalogo" target="_blank" rel="noopener"><small>Impresso · 16 × 23</small><strong>R$ 147</strong></a>
+          <a class="buybtn online" href="https://pay.hotmart.com/A109024877T?sck=catalogo" target="_blank" rel="noopener"><small>Online · PDF</small><strong>R$ 127,00</strong></a>
+          <a class="buybtn print" href="https://pay.hotmart.com/F109025064E?sck=catalogo" target="_blank" rel="noopener"><small>Impresso · 16 × 23</small><strong>R$ 147,00</strong></a>
         </div>
         <p class="prep-note">Online: PDF com acesso imediato. Impresso: 89 páginas, brochura, produção sob demanda.</p>
       </article>
@@ -577,8 +612,8 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
           <li><b>Glossário EN → PT</b> e checklist de auditoria de dados mestre</li>
         </ul>
         <div class="prep-buy">
-          <a class="buybtn online" href="https://pay.hotmart.com/E109024948L?sck=catalogo" target="_blank" rel="noopener"><small>Online · PDF</small><strong>R$ 127</strong></a>
-          <a class="buybtn print" href="https://pay.hotmart.com/S109025162T?sck=catalogo" target="_blank" rel="noopener"><small>Impresso · 16 × 23</small><strong>R$ 147</strong></a>
+          <a class="buybtn online" href="https://pay.hotmart.com/E109024948L?sck=catalogo" target="_blank" rel="noopener"><small>Online · PDF</small><strong>R$ 127,00</strong></a>
+          <a class="buybtn print" href="https://pay.hotmart.com/S109025162T?sck=catalogo" target="_blank" rel="noopener"><small>Impresso · 16 × 23</small><strong>R$ 147,00</strong></a>
         </div>
         <p class="prep-note">Online: PDF com acesso imediato. Impresso: 88 páginas, brochura, produção sob demanda.</p>
       </article>
@@ -612,9 +647,9 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
       <div class="kitbuy-body">
         <div class="kitname">SAP Master Data Exam Kit</div>
         <div class="bigprice"><small>R$</small><b>197</b><span>à vista</span></div>
-        <div class="kitparc">ou 12x no cartão · PIX e boleto</div>
+        <div class="kitparc">ou 12x com taxas · PIX e boleto</div>
         <a class="btn cyan" href="https://pay.hotmart.com/H108980063U?utm_source=catalogo&amp;utm_medium=pagina-vendas&amp;utm_campaign=sap-exam-kit&amp;utm_content=cta-exam-kit" target="_blank" rel="noopener">Quero o Exam Kit</a>
-        <p class="kitsmall">Acesso imediato pela área de membros da Hotmart · garantia de 7 dias</p>
+        <p class="kitsmall">Acesso imediato no cartão ou PIX · boleto após confirmação · garantia de 7 dias</p>
       </div>
     </aside>
   </div>
@@ -658,12 +693,39 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 0 38px;colo
         <div class="a"><p>Sim. No checkout dos livros impressos, o Exam Kit online aparece como item opcional por <b>R$ 79</b>.</p></div>
       </details>
       <details class="faq">
+        <summary>Posso comprar só um livro?</summary>
+        <div class="a"><p>Sim. Cada edição tem o seu próprio checkout em <a href="livros.html" style="color:var(--royal);font-weight:700">livros.html</a>, e o cupom do idioma dá 10% também no livro avulso. O kit é só uma forma de levar os dois com o mesmo cupom — são dois pedidos separados, com frete calculado em cada um.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Como recebo os Exam Preps e o Exam Kit?</summary>
+        <div class="a"><p>Os Exam Preps online são PDFs, liberados na Hotmart após a compra. O Exam Kit fica na área de membros da Hotmart, com os PDFs e as planilhas para baixar e manter. O acesso é imediato no cartão ou PIX; no boleto, após a confirmação do pagamento.</p></div>
+      </details>
+      <details class="faq">
         <summary>Existe garantia?</summary>
         <div class="a"><p>Todos os produtos têm garantia de 7 dias oferecida pela Hotmart.</p></div>
       </details>
     </div>
   </div>
 </section>
+
+<section class="block" id="autor" style="padding-top:0">
+  <div class="wrap">
+    <div class="authorcard">
+      <div>
+        <span class="eyebrow">Quem escreveu</span>
+        <h2>Matheus Chaves</h2>
+        <p>Principal Solution Advisor na PiLog Group, trabalhando com dados mestre de SAP em indústrias intensivas em ativos há mais de 17 anos. Autor da série SAP Master Data — MM, EAM e Executives —, publicada na Amazon em três idiomas. A série nasceu do que vejo em projeto: profissionais que entendem o processo, mas não treinaram a decisão no formato da prova.</p>
+      </div>
+      <div class="astats">
+        <div><b>17+</b><span>anos em SAP e master data</span></div>
+        <div><b>2</b><span>exames cobertos: C_TS452 e C_TS413</span></div>
+        <div><b>3</b><span>idiomas: PT · EN · ES</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
 
 <footer>
   <div class="wrap foot">

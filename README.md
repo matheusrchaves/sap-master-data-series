@@ -20,3 +20,7 @@ Site publicado (GitHub Pages): **https://matheusrchaves.github.io/sap-master-dat
 - Publicação automática pelo GitHub Pages a cada push na branch `main` (source: main / root).
 
 O repositório antigo `sap-exam-kit` mantém apenas páginas de redirecionamento para este site.
+
+## Extras
+
+`favicon.png`, `catalogo/og-image.jpg` (Open Graph 1200×630), `robots.txt`, `sitemap.xml` e `404.html` próprio.

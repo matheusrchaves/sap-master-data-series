@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://matheusrchaves.github.io/sap-master-data-series/sitemap.xml
