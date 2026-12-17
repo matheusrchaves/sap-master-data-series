@@ -2,6 +2,9 @@
 
 > Material para o afiliado convidado. Copie, adapte ao seu tom, publique.
 > Regra única: não prometa aprovação. Fale de prática, tempo e conteúdo.
+>
+> Página do programa: https://matheusrchaves.github.io/sap-master-data-series/afiliados.html
+> Nota: neste arquivo, `R\$` está escapado para renderizar corretamente em Markdown; no texto publicado, use R$.
 
 ---
 
@@ -9,7 +12,7 @@
 
 Um kit de prática para as certificações SAP **C_TS452** (MM) e **C_TS413** (EAM): 200 questões comentadas, 2 simulados cronometrados, 12 templates operacionais e um plano de estudo de 6 semanas.
 
-**Preço:** R$ 197 · **Comissão:** 50% (R$ 98,50 por venda) · **Garantia:** 7 dias
+**Preço:** R\$ 197 · **Comissão:** 50% por venda confirmada (base de cálculo e pagamento conforme as regras do Programa de Afiliados da Hotmart) · **Garantia:** 7 dias
 **Público:** consultores e key users de SAP no Brasil, em preparação para certificação.
 
 ## 2. Números que sustentam a oferta
@@ -48,7 +51,7 @@ Não é para quem nunca viu SAP. Se o público for 100% iniciante, o produto nã
 >
 > Eu montei um kit para atacar exatamente esses três pontos: 200 questões comentadas de C_TS452 e C_TS413, dois simulados e um plano de 6 semanas.
 >
-> O link está nos comentários.
+> Link nos comentários.
 
 ### Post 2 — o produto
 
@@ -98,7 +101,7 @@ Não é para quem nunca viu SAP. Se o público for 100% iniciante, o produto nã
 >
 > É material independente, em português, feito para treinar a decisão no formato da prova.
 >
-> [Link]
+> [seu link de afiliado]
 >
 > Um abraço,
 > [seu nome]
@@ -124,7 +127,7 @@ Não é para quem nunca viu SAP. Se o público for 100% iniciante, o produto nã
 
 | Objeção | Resposta |
 |---|---|
-| "É caro." | "Um retake custa US$ 250. O kit custa R$ 197 e você usa antes de marcar a prova." |
+| "É caro." | "Um retake custa US\$ 250. O kit custa R\$ 197 e você usa antes de marcar a prova." |
 | "Já tenho o curso da SAP." | "O curso ensina. O kit treina a decisão no formato da prova. São coisas diferentes." |
 | "As questões são oficiais?" | "Não. São originais, no formato da prova. Nenhuma é copiada do exame." |
 | "Garante aprovação?" | "Não. Nenhum material honesto garante. O kit reduz o tempo até você saber que está pronto." |
@@ -134,7 +137,7 @@ Não é para quem nunca viu SAP. Se o público for 100% iniciante, o produto nã
 
 ## 9. Regras do programa
 
-1. **Nunca prometa aprovação.** É proibido por política da Hotmart e pela minha.
+1. **Nunca prometa aprovação.** É proibido por política da Hotmart e do produto.
 2. **Nunca copie questão do exame.** O material é original.
 3. **Divulgue o link de afiliado**, não o link direto.
 4. **Identifique a divulgação** como publicidade quando a plataforma exigir.
@@ -144,14 +147,37 @@ Não é para quem nunca viu SAP. Se o público for 100% iniciante, o produto nã
 
 ---
 
-## 10. Materiais disponíveis
+## 10. Como pedir afiliação
+
+1. Acesse a página de recrutamento: https://affiliate.hotmart.com/affiliate-recruiting/view/3715S108980084
+2. Peça entrada no programa. A aprovação, o seu link de divulgação e o acompanhamento de vendas ficam na Hotmart.
+3. Divulgue com o seu link de afiliado — não com o link direto do produto.
+
+## 11. Materiais disponíveis
+
+Base do site: https://matheusrchaves.github.io/sap-master-data-series/
 
 | Arquivo | Uso |
 |---|---|
-| `02_visual/capa_vertical.png` | Story, post vertical |
-| `02_visual/capa_quadrada.png` | Feed, miniatura |
-| `02_visual/banner_afiliado.png` | LinkedIn, e-mail, blog |
-| `01_conteudo/banco_questoes/MM_C_TS452.json` | Amostra de questões para conteúdo |
-| `03_pagina/index.html` | Referência de copy e argumentos |
+| `afiliados.html` | Página do programa, com todos os textos e downloads |
+| `afiliados/feed-1080x1350.jpg` | Post de feed 1080×1350 (LinkedIn/Instagram) |
+| `afiliados/story-1080x1920.jpg` | Story/Reels vertical 1080×1920 com CTA |
+| `capa_vertical.png` | Capa vertical 1200×1600 (story, post vertical) |
+| `capa_quadrada.png` | Capa quadrada 1200×1200 (feed, miniatura) |
+| `banner_afiliado.png` | Banner 1200×628 (LinkedIn, e-mail, blog) |
+| `exam-kit.html` | Página de vendas (referência de copy e argumentos) |
+| `KIT_AFILIADO.md` | Este kit em texto |
 
 Ao publicar, marque **@matheuschaves** e use a hashtag **#SAPMasterData**.
+
+## 12. Checklist antes de publicar
+
+- [ ] Usei meu link de afiliado (não o link direto)?
+- [ ] O texto não promete aprovação?
+- [ ] O preço está correto (R\$ 197) e a garantia (7 dias)?
+- [ ] Deixei claro que o material é independente e não oficial da SAP?
+- [ ] A publicação está em um canal legítimo, sem spam?
+
+## 13. Aviso legal
+
+SAP, S/4HANA, C_TS452 e C_TS413 são marcas da SAP SE. O SAP Master Data Exam Kit é material independente, sem vínculo com a SAP. Programa de afiliados e pagamentos operados pela Hotmart conforme as regras do Programa de Afiliados.
