@@ -1,4 +1,4 @@
-﻿# SAP Master Data Series — site e catálogo
+# SAP Master Data Series — site e catálogo
 
 Site publicado (GitHub Pages): **https://matheusrchaves.github.io/sap-master-data-series/**
 
@@ -6,8 +6,9 @@ Site publicado (GitHub Pages): **https://matheusrchaves.github.io/sap-master-dat
 
 | Arquivo | Conteúdo |
 |---|---|
-| `index.html` | Página do SAP Master Data Exam Kit (C_TS452 + C_TS413) |
-| `catalogo.html` | Catálogo completo: livros impressos, kits por idioma, Exam Preps (online e impresso) e Exam Kit |
+| `index.html` | Página inicial — catálogo completo: livros impressos, kits por idioma, Exam Preps (online e impresso) e Exam Kit |
+| `exam-kit.html` | Página de vendas do SAP Master Data Exam Kit (C_TS452 + C_TS413) |
+| `catalogo.html` | Redireciona para a página inicial (link antigo do catálogo) |
 | `livros.html` | Kits por idioma com cupons KITPT10 / KITEN10 / KITES10 |
 | `afiliados.html` | Materiais para afiliados |
 | `catalogo/`, `livros/` | Capas otimizadas para web |
