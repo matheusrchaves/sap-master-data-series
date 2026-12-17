@@ -306,8 +306,8 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
 .prow .pmeta .pprice{display:block;font-size:11.5px;color:var(--muted);font-weight:600}
 .prow .pmeta .ppct{display:block;font-size:16px;font-weight:800;color:var(--royal);letter-spacing:-.01em;line-height:1.2}
 .prow .pmeta .ppct.muted{color:var(--muted);font-size:14px}
-.btn-mini{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;font-size:12px;font-weight:800;padding:9px 14px;white-space:nowrap;transition:background .15s,transform .15s}
-.btn-mini:hover{background:var(--royal);transform:translateY(-1px)}
+.btn-mini{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--cyan);color:#062A45;text-decoration:none;font-size:12.5px;font-weight:800;padding:10px 15px;white-space:nowrap;transition:background .15s,transform .15s}
+.btn-mini:hover{background:#6BCFF3;transform:translateY(-1px)}
 .btn-mini.muted{background:#EEF3FA;color:var(--muted);pointer-events:none}
 .btn-mini:focus-visible{outline:3px solid rgba(63,185,232,.75);outline-offset:2px}
 .line-note{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line-soft);font-size:12.5px;color:var(--muted);line-height:1.55}
@@ -336,6 +336,20 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
   .kitbar{padding:18px}
   .kitbar .btn{width:100%}
 }
+
+/* onboarding de afiliados (v3) */
+.startrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;align-items:center}
+.btn.outline{border:1px solid var(--line);background:#fff;color:var(--navy);font-size:15px;padding:16px 24px;box-shadow:none}
+.btn.outline:hover{border-color:var(--royal);color:var(--royal);box-shadow:0 10px 24px rgba(10,26,62,.08)}
+.startnote{margin:16px 0 0;font-size:13px;color:var(--muted);line-height:1.6;max-width:760px}
+.howto{margin:-6px 0 20px;padding:14px 18px;border:1px solid #BFDDF5;background:#EAF5FD;border-radius:14px;font-size:13.5px;line-height:1.58;color:#173B63}
+.howto b{color:var(--navy);font-weight:800}
+.howto a{color:var(--royal);font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.ctaactions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.ctaband p b{color:#fff}
+@media (max-width:640px){
+  .startrow .btn,.ctaactions,.ctaactions .btn{width:100%}
+}
 </style>
 </head>
 <body>
@@ -360,14 +374,14 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
       <h1>Indique o catálogo.<br>Receba por <em>cada venda</em>.</h1>
       <p class="lead">Livros impressos, Exam Preps online e o Exam Kit: <b>nove produtos ativos</b> para divulgar com o seu link. Comissão de <b>50% nos digitais</b> e percentual calculado nos impressos para dividir o líquido 50/50 com o produtor.</p>
       <div class="hero-actions">
-        <a class="btn primary" href="#produtos">Ver produtos e comissões <span aria-hidden="true">↓</span></a>
-        <a class="btn ghoston" href="#ganhos">Entenda a comissão</a>
+        <a class="btn primary" href="#afiliacao">Quero me afiliar <span aria-hidden="true">↓</span></a>
+        <a class="btn ghoston" href="#produtos">Ver produtos e comissões</a>
       </div>
       <div class="hero-meta">
+        <span>Conta grátis na Hotmart</span>
         <span>9 produtos ativos</span>
         <span>Afiliação de 1 clique</span>
         <span>Pagamento pela Hotmart</span>
-        <span>Materiais prontos</span>
       </div>
     </div>
     <aside class="hero-panel" aria-label="Resumo das comissões">
@@ -383,30 +397,35 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
   </div>
 </header>
 
-<section class="block" id="como-funciona">
+<section class="block" id="afiliacao">
   <div class="wrap">
     <div class="sechead">
-      <span class="eyebrow">Como funciona</span>
-      <h2>Você indica. A Hotmart processa. A comissão é sua.</h2>
-      <p>Sem estoque, sem atendimento e sem criar produto. Escolha um ou mais produtos do catálogo, pegue o seu link e divulgue.</p>
+      <span class="eyebrow">Como se afiliar</span>
+      <h2>Crie sua conta na Hotmart, escolha um produto e clique em Afiliar-se.</h2>
+      <p>A afiliação acontece dentro da Hotmart. Em três passos você já está com o seu link de divulgação — e pode usar os textos e imagens desta página.</p>
     </div>
     <div class="steps">
       <div class="step">
         <span class="n">01</span>
-        <h3>Escolha o produto</h3>
-        <p>Cada produto ativo tem a sua página de recrutamento na Hotmart. A afiliação é de <b>1 clique</b> para PF e PJ, com atribuição de 90 dias e comissão paga pela plataforma.</p>
+        <h3>Crie sua conta na Hotmart</h3>
+        <p>Ainda não tem conta? O cadastro é gratuito e leva poucos minutos. É a mesma conta para se afiliar, acompanhar vendas e receber comissões. <b>Já tem conta? Pule para o passo 2.</b></p>
       </div>
       <div class="step">
         <span class="n">02</span>
-        <h3>Divulgue com o seu link</h3>
-        <p>Use os posts, e-mails, roteiros e imagens desta página. Adapte ao seu tom, escolha o produto certo para o seu público e publique com o seu link de afiliado.</p>
+        <h3>Escolha o produto e clique em Afiliar-se</h3>
+        <p>Na seção <a href="#produtos">Produtos e comissões</a>, cada produto tem um botão <b>Afiliar-se</b>. Ele abre a página de recrutamento da Hotmart; a afiliação é de 1 clique para PF e PJ.</p>
       </div>
       <div class="step">
         <span class="n">03</span>
-        <h3>Receba a comissão</h3>
-        <p><b>50%</b> por venda confirmada nos digitais. Nos impressos, o percentual de cada título foi calculado para dividir o líquido 50/50 depois das taxas da Hotmart e do custo de impressão da UICLAP.</p>
+        <h3>Pegue o seu link e divulgue</h3>
+        <p>Depois de afiliado, a Hotmart mostra o seu link de divulgação. Use os posts, e-mails, roteiros e imagens desta página. O pagamento da comissão segue as regras do Programa de Afiliados.</p>
       </div>
     </div>
+    <div class="startrow">
+      <a class="btn primary" href="https://sso.hotmart.com/signup?systemOrigin=app-hotmart&amp;locale=pt-br&amp;service=https://app.hotmart.com" target="_blank" rel="noopener">Criar conta grátis na Hotmart <span aria-hidden="true">→</span></a>
+      <a class="btn outline" href="#produtos">Já tenho conta: escolher produto <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="startnote">A Hotmart abre em uma nova aba. Se você já estiver logado, o botão <b>Afiliar-se</b> do produto leva direto para a confirmação da afiliação.</p>
   </div>
 </section>
 
@@ -417,6 +436,7 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
       <h2>Nove programas ativos. Cada um com o seu link.</h2>
       <p>Todos com afiliação de 1 clique (PF e PJ), atribuição de 90 dias e comissão paga pela Hotmart. Escolha um produto ou indique o catálogo inteiro — os percentuais abaixo são os que estão configurados hoje.</p>
     </div>
+    <div class="howto"><b>Como se afiliar:</b> ainda não tem conta na Hotmart? <a href="https://sso.hotmart.com/signup?systemOrigin=app-hotmart&amp;locale=pt-br&amp;service=https://app.hotmart.com" target="_blank" rel="noopener">Crie uma grátis</a> e depois clique em <b>Afiliar-se</b> no produto. Já tem conta? Clique direto em <b>Afiliar-se</b> — o botão abre a página da Hotmart com a sua conta.</div>
     <div class="prog-grid">
       <article class="linecard full">
         <div class="linehead">
@@ -432,17 +452,17 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
             <div class="prow">
               <div class="pname"><b>SAP EAM Master Data · PT</b><span>Português · 302 p. · 16 × 23 cm</span></div>
               <div class="pmeta"><span class="pprice">R$ 154,90</span><b class="ppct">35,23%</b></div>
-              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/2665S109004607" target="_blank" rel="noopener">Solicitar</a>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/2665S109004607" target="_blank" rel="noopener">Afiliar-se</a>
             </div>
             <div class="prow">
               <div class="pname"><b>SAP EAM Master Data · EN</b><span>Inglês · 296 p. · 16 × 23 cm</span></div>
               <div class="pmeta"><span class="pprice">R$ 153,90</span><b class="ppct">35,31%</b></div>
-              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3023S109005597" target="_blank" rel="noopener">Solicitar</a>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3023S109005597" target="_blank" rel="noopener">Afiliar-se</a>
             </div>
             <div class="prow">
               <div class="pname"><b>SAP EAM Master Data · ES</b><span>Espanhol · 301 p. · 16 × 23 cm</span></div>
               <div class="pmeta"><span class="pprice">R$ 154,90</span><b class="ppct">35,26%</b></div>
-              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3098S109005788" target="_blank" rel="noopener">Solicitar</a>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3098S109005788" target="_blank" rel="noopener">Afiliar-se</a>
             </div>
           </div>
           <div>
@@ -450,17 +470,17 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
             <div class="prow">
               <div class="pname"><b>SAP MM Master Data · PT</b><span>Português · 352 p. · 16 × 23 cm</span></div>
               <div class="pmeta"><span class="pprice">R$ 158,90</span><b class="ppct">34,12%</b></div>
-              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0325S109023468" target="_blank" rel="noopener">Solicitar</a>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0325S109023468" target="_blank" rel="noopener">Afiliar-se</a>
             </div>
             <div class="prow">
               <div class="pname"><b>SAP MM Master Data · EN</b><span>Inglês · 336 p. · 16 × 23 cm</span></div>
               <div class="pmeta"><span class="pprice">R$ 157,90</span><b class="ppct">34,50%</b></div>
-              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0241S109023352" target="_blank" rel="noopener">Solicitar</a>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0241S109023352" target="_blank" rel="noopener">Afiliar-se</a>
             </div>
             <div class="prow">
               <div class="pname"><b>SAP MM Master Data · ES</b><span>Espanhol · 358 p. · 16 × 23 cm</span></div>
               <div class="pmeta"><span class="pprice">R$ 158,90</span><b class="ppct">33,94%</b></div>
-              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0283S109023415" target="_blank" rel="noopener">Solicitar</a>
+              <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0283S109023415" target="_blank" rel="noopener">Afiliar-se</a>
             </div>
           </div>
         </div>
@@ -479,12 +499,12 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
           <div class="prow">
             <div class="pname"><b>SAP MM Exam Prep · C_TS452</b><span>eBook PDF · 100 questões · R$ 127,00</span></div>
             <div class="pmeta"><span class="pprice">R$ 127,00</span><b class="ppct">50%</b></div>
-            <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0946S109024898" target="_blank" rel="noopener">Solicitar</a>
+            <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0946S109024898" target="_blank" rel="noopener">Afiliar-se</a>
           </div>
           <div class="prow">
             <div class="pname"><b>SAP EAM Exam Prep · C_TS413</b><span>eBook PDF · 100 questões · R$ 127,00</span></div>
             <div class="pmeta"><span class="pprice">R$ 127,00</span><b class="ppct">50%</b></div>
-            <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0965S109024969" target="_blank" rel="noopener">Solicitar</a>
+            <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0965S109024969" target="_blank" rel="noopener">Afiliar-se</a>
           </div>
         </div>
         <p class="line-note">São dois produtos separados, a R$ 127 cada. Para quem vai prestar os dois exames, indique o Exam Kit.</p>
@@ -502,7 +522,7 @@ footer{background:#07122B;color:#8FA6C4;padding:34px 0 30px;font-size:12.5px;bor
           <div class="prow">
             <div class="pname"><b>SAP Master Data Exam Kit · C_TS452 + C_TS413</b><span>Curso online · R$ 197,00</span></div>
             <div class="pmeta"><span class="pprice">R$ 197,00</span><b class="ppct">50%</b></div>
-            <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3715S108980084" target="_blank" rel="noopener">Solicitar</a>
+            <a class="btn-mini" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3715S108980084" target="_blank" rel="noopener">Afiliar-se</a>
           </div>
         </div>
         <p class="line-note">Para quem vai prestar os dois exames: 200 questões comentadas, 2 simulados e plano de 6 semanas em um único curso.</p>
@@ -945,7 +965,7 @@ Um abraço,
       <div class="faq">
         <details open>
           <summary>Como solicito a afiliação?</summary>
-          <p>Cada produto ativo tem a sua página de recrutamento na Hotmart — os links estão na seção <a href="#produtos">Produtos e comissões</a>. A afiliação é de 1 clique para PF e PJ, e o seu link de divulgação aparece na própria Hotmart.</p>
+          <p>Se ainda não tem conta na Hotmart, <a href="https://sso.hotmart.com/signup?systemOrigin=app-hotmart&amp;locale=pt-br&amp;service=https://app.hotmart.com" target="_blank" rel="noopener">crie uma grátis</a>. Depois vá em <a href="#produtos">Produtos e comissões</a>, clique em <b>Afiliar-se</b> no produto escolhido e confirme a afiliação — é de 1 clique para PF e PJ. O seu link de divulgação aparece na Hotmart.</p>
         </details>
         <details>
           <summary>Como recebo a comissão?</summary>
@@ -971,11 +991,14 @@ Um abraço,
 <section class="ctaband">
   <div class="wrap inner">
     <div>
-      <span class="eyebrow on-dark">Afiliados</span>
-      <h2>Escolha um produto. Ou indique o catálogo inteiro.</h2>
-      <p>A afiliação é de 1 clique em cada produto, pela Hotmart. Depois de afiliado, você recebe o seu link e já pode usar os textos e imagens desta página.</p>
+      <span class="eyebrow on-dark">Comece agora</span>
+      <h2>Ainda não tem conta na Hotmart?</h2>
+      <p>Crie sua conta gratuita, escolha um produto e clique em <b>Afiliar-se</b>. A Hotmart cuida da afiliação, dos pagamentos e dos saques.</p>
     </div>
-    <a class="btn primary" href="#produtos">Ver produtos e comissões <span aria-hidden="true">↑</span></a>
+    <div class="ctaactions">
+      <a class="btn primary" href="https://sso.hotmart.com/signup?systemOrigin=app-hotmart&amp;locale=pt-br&amp;service=https://app.hotmart.com" target="_blank" rel="noopener">Criar conta grátis na Hotmart <span aria-hidden="true">→</span></a>
+      <a class="btn ghoston" href="#produtos">Já tenho conta: escolher produto</a>
+    </div>
   </div>
 </section>
 </main>

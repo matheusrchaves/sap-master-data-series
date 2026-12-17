@@ -260,8 +260,8 @@ Não é para quem nunca viu SAP. Se o público for 100% iniciante, os produtos n
 
 ## 11. Como pedir afiliação
 
-1. Escolha o produto na tabela da seção 1.
-2. Abra o link "Solicitar": a afiliação é de 1 clique para PF e PJ.
+1. **Crie sua conta na Hotmart** (se ainda não tiver): https://sso.hotmart.com/signup?systemOrigin=app-hotmart&locale=pt-br&service=https://app.hotmart.com — o cadastro é gratuito e serve para se afiliar, acompanhar vendas e receber comissões.
+2. Escolha o produto na tabela da seção 1, abra o link **Solicitar** (ou clique em **Afiliar-se** na página de afiliados) e confirme a afiliação: é de 1 clique para PF e PJ.
 3. O seu link de divulgação e o acompanhamento de vendas ficam na Hotmart.
 
 ## 12. Materiais disponíveis
