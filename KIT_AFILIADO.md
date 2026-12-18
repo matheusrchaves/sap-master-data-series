@@ -10,21 +10,22 @@
 
 ## 1. O que promover
 
-São **nove produtos ativos** na Hotmart (além de dois Exam Preps impressos em aprovação). Todos com afiliação de 1 clique (PF e PJ), atribuição de 90 dias e comissão paga pela Hotmart.
+São **onze produtos ativos** na Hotmart. Todos com afiliação de 1 clique (PF e PJ), atribuição de 90 dias e comissão paga pela Hotmart.
 
 | Linha | Produto | Preço | Comissão | Link de afiliação |
 |---|---|---:|---:|---|
 | Digital | SAP Master Data Exam Kit — C_TS452 + C_TS413 | R\$ 197,00 | 50% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/3715S108980084) |
 | Digital | SAP MM Exam Prep — C_TS452 (eBook) | R\$ 127,00 | 50% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/0946S109024898) |
 | Digital | SAP EAM Exam Prep — C_TS413 (eBook) | R\$ 127,00 | 50% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/0965S109024969) |
-| Impresso | SAP EAM Master Data — PT (302 p.) | R\$ 154,90 | 35,23% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/2665S109004607) |
-| Impresso | SAP EAM Master Data — EN (296 p.) | R\$ 153,90 | 35,31% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/3023S109005597) |
-| Impresso | SAP EAM Master Data — ES (301 p.) | R\$ 154,90 | 35,26% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/3098S109005788) |
-| Impresso | SAP MM Master Data — PT (352 p.) | R\$ 158,90 | 34,12% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/0325S109023468) |
-| Impresso | SAP MM Master Data — EN (336 p.) | R\$ 157,90 | 34,50% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/0241S109023352) |
-| Impresso | SAP MM Master Data — ES (358 p.) | R\$ 158,90 | 33,94% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/0283S109023415) |
+| Impresso | SAP EAM Master Data — Português (302 p.) | R\$ 154,90 | 35,23% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/2665S109004607) |
+| Impresso | SAP EAM Master Data — Inglês (296 p.) | R\$ 153,90 | 35,31% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/3023S109005597) |
+| Impresso | SAP EAM Master Data — Espanhol (301 p.) | R\$ 154,90 | 35,26% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/3098S109005788) |
+| Impresso | SAP MM Master Data — Português (352 p.) | R\$ 158,90 | 34,12% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/0325S109023468) |
+| Impresso | SAP MM Master Data — Inglês (336 p.) | R\$ 157,90 | 34,50% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/0241S109023352) |
+| Impresso | SAP MM Master Data — Espanhol (358 p.) | R\$ 158,90 | 33,94% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/0283S109023415) |
+| Impresso | SAP MM Exam Prep — C_TS452 (físico, 89 p.) | R\$ 147,00 | 41,24% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/1002S109025085) |
+| Impresso | SAP EAM Exam Prep — C_TS413 (físico, 88 p.) | R\$ 147,00 | 41,31% | [Solicitar](https://affiliate.hotmart.com/affiliate-recruiting/view/1033S109025183) |
 
-**Em aprovação na Hotmart (sem link por enquanto):** SAP MM Exam Prep físico (89 p., R\$ 147,00, comissão prevista 41,24%) e SAP EAM Exam Prep físico (88 p., R\$ 147,00, comissão prevista 41,31%).
 
 **Kits por idioma:** são dois pedidos separados, um por livro, com 10% de desconto em cada um usando **KITPT10** (português), **KITEN10** (inglês) ou **KITES10** (espanhol). Indique cada livro com o seu link; o percentual configurado mantém a divisão 50/50 do líquido mesmo com o cupom.
 
